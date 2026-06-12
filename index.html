@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTodo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>SmartTodo </h1>
+            <p id="date-display"></p>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="todo-input" placeholder="Add a new task...">
+            <input type="date" id="todo-date">
+            <button id="add-btn">Add</button>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="completed">Done</button>
+        </div>
+
+        <ul id="todo-list">
+            <!-- Tasks will appear here -->
+        </ul>
+        
+        <div class="stats">
+            <span>Pending: <b id="pending-count">0</b></span>
+            <button id="clear-completed">Clear Done</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
